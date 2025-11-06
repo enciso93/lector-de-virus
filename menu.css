@@ -1,0 +1,26 @@
+.menu{
+    background-color: #333; /*Color del fondo*/
+    padding: 0; /*Quita espacio interior*/
+    margin: 0; /*Quitar margen exterior*/
+}
+.menu ul{
+    list-style-type: none; /*Quito los puntos de lista*/
+    margin: 0; 
+    padding: 0;
+    display: flex; /*Pone los elementos en linea*/
+    justify-content: center;/*Centra los elementos*/
+}
+.menu li{
+    margin: 0 15px; /*Espacio entre los elementos*/
+}
+.menu a{
+    color: white; /*Texto blanco*/
+    text-decoration: none; /*Quito el subrayado*/
+    font-weight: bold;
+    padding:  10px 15px;
+    display: block; /*Hace clic en toda el área*/
+}
+.menu a:hover{
+    background-color: #555; /*Cambia color al pasar el mouse*/
+    border-radius: 5px; /*Bordes redondeados*/
+}
